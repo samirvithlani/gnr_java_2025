@@ -177,11 +177,27 @@ Buffer
 ByteBuffer
 CharBuffer
 FIleChannel
+<----------------------------------------------->
+COllection API AND GENRICS Frameworks
+
+											Iterable
+											
+											Collection
+
+		List[i]            Set[i]                  Queue[i]					Map[i]
+		ArrayList		  TreeSet                 Dequeue  					TreeMap
+		LinkedList        HashSet 				 PriorityQueue				HashMap
+		Vector									 LinkedList	
+												
+										
 
 
 
 
 
 
+
+
+ 
 
 

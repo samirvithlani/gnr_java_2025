@@ -32,8 +32,10 @@ public class RegexDemo1 {
 		//Pattern p =Pattern.compile("[a-z]+");
 		//Pattern p =Pattern.compile("[a-zA-Z]+");
 		//Pattern p =Pattern.compile("[^0-9]*");
-		Pattern p =Pattern.compile("[^_!@#$%^&*()]*");
-		String data ="sa#";
+		//Pattern p =Pattern.compile("[^_!@#$%^&*()]*");
+		//Pattern p =Pattern.compile("[a-z&&[^m-p]]*");
+		Pattern p =Pattern.compile("^[6-9]{1}[0-9]{9}");
+		String data ="8460224296";
 		Matcher m = p.matcher(data);
 		System.out.println(m.matches());
 	}
