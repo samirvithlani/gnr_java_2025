@@ -193,11 +193,65 @@ COllection API AND GENRICS Frameworks
 
 
 
+Project: AI Agent Task Scheduler
+
+Imagine a company has an AI automation platform. Users submit tasks like:
+- Generate PDF report.
+- Analyse uploaded documents.
+- Send email notifications.
+- Generate AI images.
+- Process video.
+- Generate monthly sales reports.
+All these tasks enter a queue. The system processes them one by one.
+
+But there is a twist!
+- New tasks are added at the end.
+- Urgent tasks are added at the beginning.
+- Completed tasks are removed.
+- Failed tasks can be retried.
+- A user can cancel a pending task.
+- The system can show the next task to execute.
 
 
+===== AI AGENT TASK SCHEDULER =====
 
+1. Add Normal Task
+2. Add Urgent Task
+3. Execute Next Task
+4. View Next Task
+5. Cancel Task
+6. Display All Tasks
+7. Retry Failed Task
+8. Total Pending Tasks
+9. Clear Queue
+0. Exit
+
+Enter Choice: 1
+
+Enter Task ID: 101
+Enter Task Name: Generate PDF Report
+
+Task Added Successfully!
+
+
+class Task {
+
+    int id;
+    String name;
+    String status;
+
+    Task(int id, String name) {
+
+        this.id = id;
+        this.name = name;
+        this.status = "PENDING";
+    }
+
+    public String toString() {
+
+        return id + " - " + name + " [" + status + "]";
+    }
+}
 
 
  
-
-
